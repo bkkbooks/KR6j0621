@@ -1,0 +1,32 @@
+canonical_identifier: bkk:krp/KR6j0621/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0621/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說無量壽大智陀羅尼
+  identifiers:
+    krp: KR6j0621
+    cbeta: T21n1389
+    cbeta_old_id: T21n1389
+    authorityid: CA0003408
+    json_key: T1389
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1389.xml
+    old_id: T21n1389
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0621_000-T.yaml, hash: 'sha256:805942897a64743b179dc06da375b1456fc0d29868ef27d4bfeffcfa94c7fcf9'}
+  - {seq: 1, filename: KR6j0621_001-T.yaml, hash: 'sha256:c2a17bac10a6b98f1a0787406dbcf395b9e65ffaff4418151de581192b0cb0f4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0621_000-T.markers.yaml, hash: 'sha256:d886a924acc503b983fc0eeb2736ea647c5853c70f1d5c666fd66b15f1d78136'}
+  - {seq: 1, role: markers, filename: assets/KR6j0621_001-T.markers.yaml, hash: 'sha256:e896b169f31c2ac668879da91812451e79ea78fac66ffe5e65991a95c5b79f88'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR6j0621_T_001-juan-start, span: [body, 0, 173]}
+  label: 佛說無量壽大智陀羅尼
+  type: juan
+  level: 1
+hash: sha256:38b2e8e84421fe073917fb546e3dfc2e6ec67532196a867ec8caccb7efbe0036

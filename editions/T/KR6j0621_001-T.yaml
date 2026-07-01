@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6j0621/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 西天譯經三藏朝散大夫試光祿卿明教大師臣法賢奉詔譯那謨引婆誐嚩帝引一阿波哩彌多引喻二倪也二合引那酥尾儞室唧二合多三帝引儒仁祖切囉引惹仁左切野四怛他引誐多引野五遏囉賀二合帝引三藐訖三二合沒馱引野六怛𭔞切身他引七唵引薩哩嚩二合僧塞哥二合引囉八波哩秫馱達哩摩二合帝引九誐誐那三母訥誐二合帝引十莎婆引嚩秫提引十一摩賀引那野十二波哩嚩引哩引娑嚩二合引賀引十三
+  hash: sha256:d62e2af3ed9af0769365fd8cfee161d66a06aa5f600cd2fac33f9615e2a354be
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 佛說無量壽大智陀羅尼, id: KR6j0621_T_001-juan-start, juan_n: '001', jhead: 佛說無量壽大智陀羅尼}
+  - {type: 'cbeta:juan-end', offset: 173, content: 佛說無量壽大智陀羅尼, id: KR6j0621_T_001-juan-end, juan_n: '001', jhead: 佛說無量壽大智陀羅尼}
+metadata:
+  title: 佛說無量壽大智陀羅尼
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1389.xml
+    old_id: T21n1389
+hash: sha256:c2a17bac10a6b98f1a0787406dbcf395b9e65ffaff4418151de581192b0cb0f4
